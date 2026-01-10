@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { products } from '../data/mockData';
 import { useCart } from '../context/CartContext';
 
@@ -29,6 +29,15 @@ const ProductDetail: React.FC = () => {
   return (
     <div className="pt-32 pb-24 min-h-screen bg-surface">
       <div className="max-w-7xl mx-auto px-6">
+        <div className="mb-8">
+          <Link to="/shop" className="inline-flex items-center text-sm font-medium text-gray-500 hover:text-secondary transition-colors group">
+            <svg className="w-4 h-4 mr-2 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 19l-7-7 7-7" />
+            </svg>
+            Back to Shop
+          </Link>
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           {/* Gallery */}
           <div className="space-y-6">

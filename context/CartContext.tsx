@@ -9,6 +9,7 @@ interface CartItem extends Product {
 interface CartContextType {
     cart: CartItem[];
     addToCart: (product: Product) => void;
+    decreaseQuantity: (productId: string) => void;
     removeFromCart: (productId: string) => void;
     clearCart: () => void;
     cartCount: number;
@@ -55,6 +56,21 @@ export const CartProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
         // setIsCartOpen(true); 
     };
 
+
+    const decreaseQuantity = (productId: string) => {
+        setCart(prev => {
+            const existing = prev.find(item => item.id === productId);
+            if (existing && existing.quantity > 1) {
+                return prev.map(item =>
+                    item.id === productId
+                        ? { ...item, quantity: item.quantity - 1 }
+                        : item
+                );
+            }
+            return prev;
+        });
+    };
+
     const removeFromCart = (productId: string) => {
         setCart(prev => prev.filter(item => item.id !== productId));
     };
@@ -70,6 +86,7 @@ export const CartProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
         <CartContext.Provider value={{
             cart,
             addToCart,
+            decreaseQuantity,
             removeFromCart,
             clearCart,
             cartCount,
