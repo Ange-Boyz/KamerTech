@@ -23,7 +23,7 @@ export const products: Product[] = [
   },
   {
     id: '2',
-    name: 'Kemar AirLight X',
+    name: 'HP Spectre x360',
     price: 1299,
     category: 'Ultraportable',
     description: 'Lighter than air, stronger than ever. The perfect companion for those who move at the speed of thought.',
@@ -41,7 +41,7 @@ export const products: Product[] = [
   },
   {
     id: '3',
-    name: 'Kemar Executive S7',
+    name: 'Dell XPS 13',
     price: 1899,
     category: 'Business',
     description: 'Sophistication meets power. A clean, professional aesthetic for the modern workplace.',
