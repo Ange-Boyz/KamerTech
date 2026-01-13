@@ -23,7 +23,7 @@ const LandingPage: React.FC = () => {
             New Arrival
           </span>
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-serif font-bold text-secondary mb-8 tracking-tighter leading-none animate-slide-up">
-            Kemar <span className="text-gray-300 italic">Zenith</span>
+            Kamer <span className="text-gray-300 italic">Zenith</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-500 mb-12 max-w-2xl mx-auto leading-relaxed animate-slide-up" style={{ animationDelay: '0.1s' }}>
             Engineered for the impossible. Experience the fusion of art and architecture in our most powerful machine yet.
